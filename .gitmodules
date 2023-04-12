@@ -27,7 +27,7 @@
 	branch = master
 [submodule "libbitdht"]
 	path = libbitdht
-	url = https://github.com/RetroShare/BitDHT.git
+	url = ../BitDHT.git
 	branch = master
 [submodule "libretroshare"]
 	path = libretroshare
