@@ -74,6 +74,7 @@ title Build - %SourceName%-%RsBuildConfig% Qt-%QtVersion% %RsToolchain% [qmake]
 set RS_QMAKE_CONFIG=%RS_QMAKE_CONFIG% "CONFIG+=%RsBuildConfig%"
 if "%ParamAutologin%"=="1" set RS_QMAKE_CONFIG=%RS_QMAKE_CONFIG% "CONFIG+=rs_autologin"
 if "%ParamPlugins%"=="1" set RS_QMAKE_CONFIG=%RS_QMAKE_CONFIG% "CONFIG+=retroshare_plugins"
+set RS_QMAKE_CONFIG=%RS_QMAKE_CONFIG% "CONFIG+=gxsthewire"
 
 :: Dump the active build config into a file
 echo %RS_QMAKE_CONFIG% > buildinfo.txt
