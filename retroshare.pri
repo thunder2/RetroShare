@@ -806,6 +806,9 @@ win32-g++|win32-clang-g++ {
     DEFINES *= WINVER=0x0501
 
     message(***retroshare.pri:Win32 PREFIX $$PREFIX INCLUDEPATH $$INCLUDEPATH QMAKE_LIBDIR $$QMAKE_LIBDIR DEFINES $$DEFINES)
+
+    # Fix compiling error of RapidJSON with gcc>14
+    QMAKE_CXXFLAGS += -Wno-template-body
 }
 
 win32-clang-g++ {
