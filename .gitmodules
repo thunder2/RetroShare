@@ -35,7 +35,7 @@
 	branch = master
 [submodule "retroshare-webui"]
 	path = retroshare-webui
-	url = https://github.com/RetroShare/RSNewWebUI.git
+	url = ../RSNewWebUI.git
 	branch = master
 [submodule "supportlibs/librnp"]
 	path = supportlibs/librnp
