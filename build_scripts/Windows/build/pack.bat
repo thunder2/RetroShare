@@ -167,8 +167,10 @@ rmdir /S /Q "%RsDeployPath%\stylesheets\standard" %Quite%
 
 echo copy sounds
 xcopy /S "%SourcePath%\retroshare-gui\src\sounds" "%RsDeployPath%\sounds" %Quite%
+del /Q "%RsDeployPath%\sounds\CREDITS" %Quite%
 if "%ParamPlugins%"=="1" (
 	xcopy /S "%SourcePath%\plugins\Voip\gui\sounds" "%RsDeployPath%\sounds" %Quite%
+	del /Q "%RsDeployPath%\sounds\CREDITS" %Quite%
 )
 
 echo copy license
