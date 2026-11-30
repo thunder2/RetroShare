@@ -18,16 +18,16 @@
 
 TEMPLATE = subdirs
 
-lessThan(QT_MAJOR_VERSION,6) {
-    # Qt 5
-SUBDIRS += \
-                VOIP \
-}
+#lessThan(QT_MAJOR_VERSION,6) {
+#    # Qt 5
+#SUBDIRS += \
+#                VOIP \
+#}
 SUBDIRS += \
 		FeedReader \
-		RetroChess \
-		QtPaint \
-		retroGit \
-		Lua4RS \
-		RsWiki \
-		retroGames
+#		RetroChess \
+#		QtPaint \
+#		retroGit \
+#		Lua4RS \
+#		RsWiki \
+#		retroGames
