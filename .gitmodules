@@ -56,3 +56,6 @@
 [submodule "plugins/RsWiki"]
 	path = plugins/RsWiki
 	url = ../RsWiki.git
+[submodule "plugins/retroGames"]
+	path = plugins/retroGames
+	url = ../retroGames.git

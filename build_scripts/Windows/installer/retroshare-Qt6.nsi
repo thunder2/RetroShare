@@ -338,6 +338,7 @@ ${!defineifexist} PLUGIN_QTPAINT_EXISTS "${RELEASEDIR}\plugins\QtPaint\lib\QtPai
 ${!defineifexist} PLUGIN_RETROGIT_EXISTS "${RELEASEDIR}\plugins\retroGit\lib\RetroGit.dll"
 ${!defineifexist} PLUGIN_LUA4RS_EXISTS "${RELEASEDIR}\plugins\Lua4RS\lib\Lua4RS.dll"
 ${!defineifexist} PLUGIN_RSWIKI_EXISTS "${RELEASEDIR}\plugins\RsWiki\lib\RsWiki.dll"
+${!defineifexist} PLUGIN_RETROGAMES_EXISTS "${RELEASEDIR}\plugins\retroGames\lib\RetroGames.dll"
 
 !ifdef PLUGIN_FEEDREADER_EXISTS
 !define /ifndef PLUGIN_EXISTS
@@ -358,6 +359,9 @@ ${!defineifexist} PLUGIN_RSWIKI_EXISTS "${RELEASEDIR}\plugins\RsWiki\lib\RsWiki.
 !define /ifndef PLUGIN_EXISTS
 !endif
 !ifdef PLUGIN_RSWIKI_EXISTS
+!define /ifndef PLUGIN_EXISTS
+!endif
+!ifdef PLUGIN_RETROGAMES_EXISTS
 !define /ifndef PLUGIN_EXISTS
 !endif
 
@@ -419,6 +423,13 @@ ${!defineifexist} PLUGIN_RSWIKI_EXISTS "${RELEASEDIR}\plugins\RsWiki\lib\RsWiki.
       File "${RELEASEDIR}\plugins\RsWiki\lib\RsWiki.dll"
       SetOutPath "$INSTDIR"
       File "${EXTERNAL_LIB_DIR}\bin\lua*.dll"
+    SectionEnd
+  !endif
+
+  !ifdef PLUGIN_RETROGAMES_EXISTS
+    Section $(Section_Plugin_RetroGames) Section_Plugin_RetroGames
+      SetOutPath "$DataDir\extensions6"
+      File "${RELEASEDIR}\plugins\retroGames\lib\RetroGames.dll"
     SectionEnd
   !endif
   SectionGroupEnd
@@ -528,6 +539,7 @@ SectionEnd
   !insertmacro MUI_DESCRIPTION_TEXT ${Section_Plugin_RetroGit} $(Section_Plugin_RetroGit_Desc)
   !insertmacro MUI_DESCRIPTION_TEXT ${Section_Plugin_Lua4RS} $(Section_Plugin_Lua4RS_Desc)
   !insertmacro MUI_DESCRIPTION_TEXT ${Section_Plugin_RsWiki} $(Section_Plugin_RsWiki_Desc)
+  !insertmacro MUI_DESCRIPTION_TEXT ${Section_Plugin_RetroGames} $(Section_Plugin_RetroGames_Desc)
 ;  !insertmacro MUI_DESCRIPTION_TEXT ${Section_Link} $(Section_Link_Desc)
   !insertmacro MUI_DESCRIPTION_TEXT ${Section_AutoStart} $(Section_AutoStart_Desc)
   !insertmacro MUI_DESCRIPTION_TEXT ${Section_Tor} $(Section_Tor_Desc)

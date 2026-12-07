@@ -36,6 +36,8 @@
 !insertmacro LANG_STRING Section_Plugin_Lua4RS_Desc "Installs plugin Lua4RS."
 !insertmacro LANG_STRING Section_Plugin_RsWiki "RsWiki"
 !insertmacro LANG_STRING Section_Plugin_RsWiki_Desc "Installs plugin RsWiki."
+!insertmacro LANG_STRING Section_Plugin_RetroGames "RetroGames"
+!insertmacro LANG_STRING Section_Plugin_RetroGames_Desc "Installs plugin RetroGames."
 !insertmacro LANG_STRING Section_AutoStart "Automatischer Programmstart"
 !insertmacro LANG_STRING Section_AutoStart_Desc "Beim Start automatisch ausführen."
 !insertmacro LANG_STRING Page_InstallMode "Installationsmodus"

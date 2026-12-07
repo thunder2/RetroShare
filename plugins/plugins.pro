@@ -29,4 +29,5 @@ SUBDIRS += \
 		QtPaint \
 		retroGit \
 		Lua4RS \
-		RsWiki
+		RsWiki \
+		retroGames
