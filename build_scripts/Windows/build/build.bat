@@ -83,8 +83,11 @@ popd
 
 title %COMSPEC%
 
-if errorlevel 1 %cecho% error "\nBuild failed\n"
-exit /B %ERRORLEVEL%
+if errorlevel 1 (
+	%cecho% error "\nBuild failed\n"
+	exit /B 1
+)
+exit /B 0
 
 :error_env
 echo Failed to initialize environment.
